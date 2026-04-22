@@ -1,0 +1,12 @@
+# Core has zero required deps — everything below is optional per-feature.
+
+# Model backends
+anthropic>=0.40
+openai>=1.50
+
+# ChatApp gateway
+fastapi>=0.110
+uvicorn>=0.30
+
+# Optional embedding discovery (choose one)
+# sentence-transformers>=2.7
